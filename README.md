@@ -1,5 +1,7 @@
 # 献立 kondate — Recipes
 
+[![Open Weights Endorsed](https://kongeskog.github.io/boycott-claude/badges/open-weights-endorsed.svg)](https://kongeskog.github.io/boycott-claude/) [![Built Without Claude](https://kongeskog.github.io/boycott-claude/badges/no-claude.svg)](https://kongeskog.github.io/boycott-claude/)
+
 A recipe book for the [Mudita Kompakt](https://mudita.com/products/kompakt/): recipes saved from
 the pages they were found on or typed in by hand, kept on the phone, and read one step at a time
 at the stove. Built with Mudita's [MMD](https://github.com/mudita/MMD) design system. It installs
